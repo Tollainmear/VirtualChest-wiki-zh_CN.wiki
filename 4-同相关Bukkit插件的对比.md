@@ -1,9 +1,9 @@
-:smiley: 直接支持 
-:smile: 间接支持（需要一些相对复杂的操作）  
-:confused: 理论上支持但未实际测试
-:disappointed_relieved: 当前不支持
-:disappointed: 不打算支持
-:wink: 海绵服务器不存在的问题
+:smiley: 直接支持    
+:smile: 间接支持（需要一些相对复杂的操作）       
+:confused: 理论上支持但未实际测试     
+:disappointed_relieved: 当前不支持     
+:disappointed: 不打算支持      
+:wink: 海绵服务器不存在的问题     
 
 # ChestCommands
 
